@@ -38,19 +38,21 @@
     "homepage": "https://github.com/supsign/vue3-tools#readme",
     "devDependencies": {
         "@babel/types": "^7.20.5",
+        "@eslint/js": "^10.0.1",
         "@types/node": "^22.20.5",
-        "@typescript-eslint/eslint-plugin": "^5.45.0",
-        "@typescript-eslint/parser": "^5.45.0",
+        "@typescript-eslint/eslint-plugin": "^8.75.0",
+        "@typescript-eslint/parser": "^8.75.0",
         "@vitejs/plugin-vue": "^6.1.2",
         "@vue/tsconfig": "^0.9.1",
-        "eslint": "^8.30.0",
-        "eslint-plugin-vue": "^9.8.0",
+        "eslint": "^10.17.0",
+        "eslint-plugin-vue": "^10.13.0",
+        "globals": "^17.15.1",
         "sass": "^1.109.0",
         "typescript": "^5.9.3",
         "vite": "8.4.4",
-        "vitest": "^4.1.11",
+        "vitest": "^5.1.2",
         "vue": "^3.5.48",
-        "vue-eslint-parser": "^9.1.0",
+        "vue-eslint-parser": "^10.5.1",
         "vue-tsc": "^3.4.4"
     }
 }
